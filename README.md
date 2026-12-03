@@ -36,34 +36,80 @@ I build and defend enterprise-style environments (Active Directory, SIEM pipelin
 ## 🚀 Featured Projects
 
 ### 🛡️ AEGIS Enterprise Cybersecurity Home Lab
-Isolated enterprise lab simulating identity management, endpoints, firewalling, and threat detection.
-- Windows Server 2025 domain controller with Group Policy baselines and a Windows 11 workstation with Sysmon logging
-- Splunk, Wazuh, and Suricata detecting failed logins, account changes, and encoded PowerShell execution
 
-`Active Directory` `Splunk` `Wazuh` `Sysmon` `OPNsense` `Suricata`
+An isolated enterprise-style lab for hands-on practice with identity management, endpoint monitoring, firewalling, and threat detection, built entirely in VirtualBox.
+
+**What I built**
+- Windows Server 2025 domain controller (`corp.aegis.test`) with Active Directory Domain Services, DNS, Organizational Units, privileged user management, and Group Policy security baselines
+- Windows 11 domain workstation with Sysmon logging, running on an internal network (`10.50.0.0/24`)
+- Splunk Enterprise, Wazuh SIEM, and Suricata IDS, with OPNsense for firewalling and segmentation
+- Detection rules that I tested and validated against failed logins, account changes, and encoded PowerShell execution
+
+**Skills demonstrated:** identity security, log collection and correlation, detection engineering, alert validation
+
+`Active Directory` `Windows Server 2025` `Splunk` `Wazuh` `Sysmon` `OPNsense` `Suricata` `VirtualBox`
+
 <!-- Add your repo link: **[View Repository →](https://github.com/Rojinkarki/YOUR-REPO)** -->
+
+---
 
 ### 🧠 Sentinel Graph AI
-Security investigation platform that maps relationships between identities, assets, permissions, and security events to connect isolated alerts.
-- Modular FastAPI backend with PostgreSQL and a React dashboard for technical and non-technical users
-- Dockerized, with testing, linting, and migration checks automated in GitHub Actions
 
-`Python` `FastAPI` `PostgreSQL` `React` `Docker` `GitHub Actions`
+A security investigation platform that maps the relationships between user identities, assets, permissions, and security events, so analysts can connect isolated alerts instead of reading them one by one.
+
+**What I built**
+- Modular FastAPI backend with PostgreSQL storage and Alembic database migrations
+- React dashboard that lets technical and non-technical users trace security risks visually
+- Authentication and authorization, secure configuration management, and a REST API layer
+- Docker containers for each service, plus GitHub Actions workflows that automate testing, linting, and migration checks
+- Azure deployment architecture for the cloud-hosted version
+
+**Skills demonstrated:** full-stack development, API design, security data modeling, CI/CD, cloud deployment
+
+`Python` `FastAPI` `PostgreSQL` `React` `Docker` `GitHub Actions` `Azure`
+
 <!-- Add your repo link: **[View Repository →](https://github.com/Rojinkarki/YOUR-REPO)** -->
 
+---
+
 ### 🪐 ARES-1 Operational Technology Cyber-Defense Network
-Segmented network isolating critical control systems from untrusted endpoints, tested against unauthorized-access scenarios.
-- VLANs, 802.1Q trunking, extended ACLs, and sticky-MAC port security enforcing least privilege
+
+A segmented network architecture, simulated in Cisco Packet Tracer, that isolates critical life-support and control systems from untrusted endpoints.
+
+**What I built**
+- Six VLANs (10 / 20 / 30 / 40 / 50 / 60) with a dedicated native/unused VLAN 999, using router-on-a-stick and 802.1Q trunking for inter-VLAN routing
+- Extended ACLs that enforce least-privilege traffic flow between zones
+- Sticky-MAC port security and shutdown of unused ports to harden the access layer
+- Tested unauthorized-access scenarios to confirm that compromised endpoints could not reach critical infrastructure zones
+
+**Skills demonstrated:** network segmentation, access control, defense in depth, limiting lateral movement
 
 `Cisco Packet Tracer` `VLANs` `ACLs` `802.1Q` `Port Security`
 
+---
+
 ### 🔐 Py-NetSec-Toolkit
-Python CLI for port scanning, banner grabbing, HTTP security-header analysis, hashing, and log analysis that flags suspicious logins. Tested with `pytest`.
+
+A modular Python command-line toolkit that automates common network-security and analysis tasks.
+
+**What I built**
+- TCP port scanner with service banner grabbing
+- HTTP security-header analyzer
+- Cryptographic hashing utilities
+- Log-file analyzer that flags suspicious authentication activity
+- CLI built with `argparse` and covered by automated `pytest` tests
+
+`Python` `TCP/IP` `HTTP` `pytest`
 
 **[View Repository →](https://github.com/Rojinkarki/py-netsec-toolkit)**
 
+---
+
 ### 🌐 NetVault
-Terminal-style web app for documenting network architectures, built for CCNA, CCNP, and Network+ learners.
+
+A terminal-inspired web application for managing and showcasing network architectures, designed for networking students, CCNA/CCNP learners, Network+ candidates, and engineers building infrastructure portfolios.
+
+`JavaScript` `Web Development` `Networking`
 
 **[View Repository →](https://github.com/Rojinkarki/NetVault)** · **[Live Demo →](https://net-vault.vercel.app)**
 
@@ -71,16 +117,48 @@ Terminal-style web app for documenting network architectures, built for CCNA, CC
 
 ## 💼 Experience
 
-**IT Technician** · ComTech Group · *Aug 2023 – Jul 2025*
-- Deployed and maintained 1,000+ Windows endpoints across 15+ client organizations
-- Resolved incidents through root-cause analysis and configured routers, switches, and endpoint security
+### IT Technician
+**ComTech Group Company Pvt. Ltd.** · Kathmandu, Nepal · *Aug 2023 – Jul 2025*
 
-**System Administrator Intern** · Agriculture Development Bank · *Feb 2023 – Jul 2023*
-- Supported Windows Server 2022 and Active Directory for 1,600+ users across 250+ branches
-- Managed 500+ AD accounts and GPO access controls, and resolved 100+ authentication and access incidents
+Handled IT infrastructure, networking, and security for company and client environments across 15+ organizations.
 
-**IT Support Intern** · Naya Patrika & Baahrakhari Media · *Jul 2022 – Nov 2022*
-- Kept publishing operations at 100% uptime and deployed Kaspersky endpoint security across workstation fleets
+- Deployed, configured, and maintained **1,000+ Windows endpoints** and enterprise applications
+- Resolved hardware, software, user-access, and network incidents through root-cause analysis, restoring services quickly
+- Configured routers, switches, TCP/IP settings, and endpoint security solutions on client networks
+- Provided on-site and remote support, and handled OS deployment and workstation setup
+- Worked with a 25-person IT team on escalated incidents and **standardized troubleshooting documentation**
+- Followed a consistent workflow on every ticket: *identify → diagnose → isolate → resolve → validate → document*
+
+**Tech:** `Windows` `Networking` `TCP/IP` `Endpoint Security` `Troubleshooting`
+
+---
+
+### System Administrator Intern
+**Agriculture Development Bank** · Kathmandu, Nepal · *Feb 2023 – Jul 2023*
+
+Supported a large-scale enterprise Active Directory deployment where secure authentication and reliable access were critical to daily operations.
+
+- Supported infrastructure for **1,600+ users across 250+ bank branches** on Windows Server 2022 and Active Directory
+- Managed **500+ AD user accounts**, security groups, Organizational Units, role-based permissions, and Group Policy (GPO) access controls
+- Resolved **100+ incidents** involving domain authentication, account permissions, endpoint access, and network connectivity
+- Joined workstations to the central domain and helped keep identity configurations consistent across branches
+- Assisted with routers, switches, firewalls, inbound/outbound firewall rules, and server backup operations to support security and service continuity
+
+**Tech:** `Active Directory` `Group Policy` `Windows Server 2022` `IAM` `Firewalls`
+
+---
+
+### IT Support Intern
+**Naya Patrika & Baahrakhari Media** · Kathmandu, Nepal · *Jul 2022 – Nov 2022*
+
+Provided desktop, network, and systems support in a fast-paced media environment where downtime directly affected publishing.
+
+- Maintained **100% uptime** for daily publishing operations
+- Deployed and configured **Kaspersky endpoint security** across workstation fleets, keeping protection policies consistent
+- Diagnosed and fixed hardware failures, printer and peripheral errors, application issues, and LAN connectivity problems for editorial and administrative staff
+- Assisted with monitoring and maintaining internal servers and with firewall and network configuration
+
+**Tech:** `Endpoint Security` `Kaspersky` `LAN` `Windows` `Servers`
 
 [Full details on LinkedIn →](https://www.linkedin.com/in/rojinkarki/)
 
