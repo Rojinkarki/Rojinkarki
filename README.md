@@ -5,8 +5,8 @@
 <h1 align="center">Rojin Karki</h1>
 
 <p align="center">
-  <b>Cybersecurity Student · Security Engineering · Detection & Network Security</b><br/>
-  Computer Science (Cybersecurity) at De Anza College · Sunnyvale, CA
+  <b>Aspiring Security Engineer · Detection & Identity Security · Network Defense</b><br/>
+  Computer Science (Cybersecurity) @ De Anza College · Sunnyvale, CA
 </p>
 
 <p align="center">
@@ -17,24 +17,31 @@
 
 ---
 
-## About
+I build and defend enterprise-style environments (Active Directory, SIEM pipelines, segmented networks) and write the Python tooling around them.
 
-Computer Science student specializing in cybersecurity, with nearly 3 years of IT experience across enterprise systems administration, network security, and technical support.
+🔎 **Open to:** Cybersecurity, SOC, and Security Engineering internships  
+🛠️ **Currently:** Building Sentinel Graph AI and expanding my AEGIS detection lab
 
-- Supported **Active Directory** for **1,600+ users across 250+ bank branches**
-- Built an enterprise security lab with **Splunk, Wazuh, Suricata, and Sysmon**
-- Developing full-stack security investigation tools with **Python, FastAPI, and React**
+<table align="center">
+  <tr>
+    <td align="center"><b>1,600+</b><br/><sub>users supported<br/>on Active Directory</sub></td>
+    <td align="center"><b>250+</b><br/><sub>bank branches<br/>supported</sub></td>
+    <td align="center"><b>1,000+</b><br/><sub>Windows endpoints<br/>deployed</sub></td>
+    <td align="center"><b>500+</b><br/><sub>AD accounts<br/>managed</sub></td>
+  </tr>
+</table>
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 🛡️ AEGIS Enterprise Cybersecurity Home Lab
 Isolated enterprise lab simulating identity management, endpoints, firewalling, and threat detection.
-- Windows Server 2025 domain controller with Group Policy security baselines and a Windows 11 workstation with Sysmon logging
-- Splunk Enterprise, Wazuh SIEM, and Suricata IDS detecting failed logins, account changes, and encoded PowerShell execution
+- Windows Server 2025 domain controller with Group Policy baselines and a Windows 11 workstation with Sysmon logging
+- Splunk, Wazuh, and Suricata detecting failed logins, account changes, and encoded PowerShell execution
 
-`Active Directory` `Splunk` `Wazuh` `Sysmon` `OPNsense` `Suricata` `VirtualBox`
+`Active Directory` `Splunk` `Wazuh` `Sysmon` `OPNsense` `Suricata`
+<!-- Add your repo link: **[View Repository →](https://github.com/Rojinkarki/YOUR-REPO)** -->
 
 ### 🧠 Sentinel Graph AI
 Security investigation platform that maps relationships between identities, assets, permissions, and security events to connect isolated alerts.
@@ -42,69 +49,69 @@ Security investigation platform that maps relationships between identities, asse
 - Dockerized, with testing, linting, and migration checks automated in GitHub Actions
 
 `Python` `FastAPI` `PostgreSQL` `React` `Docker` `GitHub Actions`
+<!-- Add your repo link: **[View Repository →](https://github.com/Rojinkarki/YOUR-REPO)** -->
 
 ### 🪐 ARES-1 Operational Technology Cyber-Defense Network
-Segmented network that isolates critical control systems from untrusted endpoints.
-- VLANs, 802.1Q trunking, extended ACLs, sticky-MAC port security, and unused-port shutdown to enforce least privilege
-- Tested unauthorized-access scenarios to confirm compromised endpoints could not reach critical zones
+Segmented network isolating critical control systems from untrusted endpoints, tested against unauthorized-access scenarios.
+- VLANs, 802.1Q trunking, extended ACLs, and sticky-MAC port security enforcing least privilege
 
 `Cisco Packet Tracer` `VLANs` `ACLs` `802.1Q` `Port Security`
 
-### 🔐 [Py-NetSec-Toolkit](https://github.com/Rojinkarki/py-netsec-toolkit)
-Python CLI toolkit for network-security tasks: TCP port scanning, banner grabbing, HTTP security-header analysis, hashing, and log analysis that flags suspicious logins. Built with `argparse` and tested with `pytest`.
+### 🔐 Py-NetSec-Toolkit
+Python CLI for port scanning, banner grabbing, HTTP security-header analysis, hashing, and log analysis that flags suspicious logins. Tested with `pytest`.
 
-`Python` `TCP/IP` `HTTP` `pytest`
+**[View Repository →](https://github.com/Rojinkarki/py-netsec-toolkit)**
 
-### 🌐 [NetVault](https://github.com/Rojinkarki/NetVault) · [Live Demo](https://net-vault.vercel.app)
-Terminal-style web app for documenting and showcasing network architectures, built for CCNA, CCNP, and Network+ learners.
+### 🌐 NetVault
+Terminal-style web app for documenting network architectures, built for CCNA, CCNP, and Network+ learners.
 
-`JavaScript` `Web Development` `Networking`
-
----
-
-## Experience
-
-**IT Technician** · ComTech Group Company Pvt. Ltd. · *Aug 2023 – Jul 2025 · Kathmandu, Nepal*
-- Deployed, configured, and maintained **1,000+ Windows endpoints** and enterprise applications across **15+ client organizations**
-- Resolved hardware, software, access, and network incidents through root-cause analysis
-- Configured routers, switches, TCP/IP, and endpoint security on client networks
-- Worked with a 25-person IT team on escalations and standardized troubleshooting documentation
-
-**System Administrator Intern** · Agriculture Development Bank · *Feb 2023 – Jul 2023 · Kathmandu, Nepal*
-- Supported infrastructure for **1,600+ users across 250+ branches** on Windows Server 2022 and Active Directory
-- Managed **500+ AD accounts**, security groups, role-based permissions, and GPO access controls
-- Resolved **100+ incidents** involving domain authentication, permissions, endpoint access, and connectivity
-- Assisted with routers, switches, firewall rules, and server backups
-
-**IT Support Intern** · Naya Patrika & Baahrakhari Media · *Jul 2022 – Nov 2022 · Kathmandu, Nepal*
-- Supported desktops, networks, and systems to keep daily publishing operations running with 100% uptime
-- Deployed Kaspersky endpoint security across workstation fleets
-- Diagnosed hardware, application, printer, and LAN issues for editorial and administrative staff
+**[View Repository →](https://github.com/Rojinkarki/NetVault)** · **[Live Demo →](https://net-vault.vercel.app)**
 
 ---
 
-## Skills
+## 💼 Experience
+
+**IT Technician** · ComTech Group · *Aug 2023 – Jul 2025*
+- Deployed and maintained 1,000+ Windows endpoints across 15+ client organizations
+- Resolved incidents through root-cause analysis and configured routers, switches, and endpoint security
+
+**System Administrator Intern** · Agriculture Development Bank · *Feb 2023 – Jul 2023*
+- Supported Windows Server 2022 and Active Directory for 1,600+ users across 250+ branches
+- Managed 500+ AD accounts and GPO access controls, and resolved 100+ authentication and access incidents
+
+**IT Support Intern** · Naya Patrika & Baahrakhari Media · *Jul 2022 – Nov 2022*
+- Kept publishing operations at 100% uptime and deployed Kaspersky endpoint security across workstation fleets
+
+[Full details on LinkedIn →](https://www.linkedin.com/in/rojinkarki/)
+
+---
+
+## 🧰 Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,bash,c,js,fastapi,postgres,react,docker,git,github,linux,ubuntu,azure" alt="Tech stack" />
+</p>
 
 | | |
 |---|---|
 | **Security & SIEM** | Splunk, Wazuh, Sysmon, Suricata IDS, Wireshark, Threat Detection, Incident Response |
 | **Systems & IAM** | Active Directory, Group Policy, Windows Server, Linux (Ubuntu, Kali), Endpoint Security |
-| **Networking** | TCP/IP, Subnetting, VLANs, Inter-VLAN Routing, ACLs, DNS, DHCP, OPNsense, Cisco Packet Tracer |
-| **Development** | Python, Bash, SQL, C, JavaScript, FastAPI, PostgreSQL, REST APIs |
-| **DevOps** | Git, GitHub, Docker, GitHub Actions, CI/CD |
+| **Networking** | TCP/IP, VLANs, Inter-VLAN Routing, ACLs, DNS, DHCP, OPNsense, Cisco Packet Tracer |
+| **Development** | Python, Bash, SQL, C, JavaScript, FastAPI, PostgreSQL, Docker, GitHub Actions |
 
 ---
 
-## Education & Certification
+## 🎓 Education & Certification
 
-- **De Anza College** · Computer Science (Cybersecurity) · Sep 2026 – Present · *Expected Aug 2029*
-- **University of Wisconsin–Green Bay** · Computer Science (Cybersecurity) · Sep 2025 – May 2026 · GPA 3.9
-- **Google Cybersecurity Professional Certificate** · Google / Coursera · Aug 2026
+- **De Anza College**: Computer Science (Cybersecurity), Sep 2026 – Present, expected Aug 2029
+- **University of Wisconsin–Green Bay**: Computer Science (Cybersecurity), GPA 3.9
+- **Google Cybersecurity Professional Certificate**: Google / Coursera, Aug 2026
 
 ---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rojinkarki&theme=tokyonight&hide_border=true&timezone=America%2FLos_Angeles" alt="GitHub Streak" />
-</p>
+## 📫 Let's Connect
+
+I'm happy to talk about security engineering, detection, and internship opportunities.  
+**[LinkedIn](https://www.linkedin.com/in/rojinkarki/)** · **[Portfolio](https://rojinkarki.com.np)** · **[Email](mailto:karkirojin999@gmail.com)**
 
 <p align="center"><i>Building secure systems, understanding how they work, and engineering them better.</i></p>
